@@ -33,7 +33,8 @@ export default function CoverLetterPage() {
       ? `I would welcome the opportunity to discuss how my background and enthusiasm can contribute to ${company || "[Company]"}'s continued success. Thank you for considering my application. I look forward to hearing from you.`
       : `I'd love the chance to chat more about how I can contribute to ${company || "[Company]"} — thanks so much for reading!`;
 
-    return `${name || "[Your Name"]}\n${today}\n\nTo: Hiring Manager, ${company || "[Company]"}\n\nSubject: Application for ${role || "[Role]"}\n\n${greeting}\n\n${opener}\n\n${middle}\n\n${closer}\n\nSincerely,\n${name || "[Your Name]"}`;
+    return [(name || "[Your Name]"), today, "", "To: Hiring Manager, " + (company || "[Company]"), "", "Subject: Application for " + (role || "[Role]"), "", greeting, "", opener, "", middle, "", closer, "", "Sincerely,", (name || "[Your Name]")].join("\n");
+
   }, [name, company, role, experience, keyPoints, tone]);
 
   const copy = () => {

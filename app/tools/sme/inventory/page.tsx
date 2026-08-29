@@ -63,8 +63,6 @@ export default function InventoryPage() {
       icon={Package}
       breadcrumb={[{ label: "Home", href: "/" }, { label: "SME" }, { label: "Inventory" }]}
     >
-      breadcrumb={[{ label: "Home", href: "/" }, { label: "SME" }, { label: "Inventory" }]}
-    >
       <div className="space-y-5">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
           <div className="p-4 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-xl">
@@ -98,6 +96,7 @@ export default function InventoryPage() {
             <Input type="number" placeholder="Price" value={form.price} onChange={(e) => setForm({ ...form, price: e.target.value })} />
             <Input type="number" placeholder="Low Alert" value={form.lowStock} onChange={(e) => setForm({ ...form, lowStock: e.target.value })} />
           {items.length > 0 && <Button variant="outline" onClick={exportCSV}><Download size={14} /> CSV</Button>}
+        </div>
         </div>
 
         {filtered.length > 0 ? (
@@ -138,14 +137,4 @@ export default function InventoryPage() {
     </ModuleLayout>
   );
 }
-          </div>
-          <div className="mt-2 flex justify-end">
-            <Button onClick={add}><Plus size={14} /> Add Product</Button>
-          </div>
-        </div>
-
-        <div className="flex items-center gap-2">
-          <Input placeholder="Filter…" value={filter} onChange={(e) => setFilter(e.target.value)} />
-          {items.length > 0 && <Button variant="outline" onClick={exportCSV}><Download size={14} /> CSV</Button>}
-        </div>
 

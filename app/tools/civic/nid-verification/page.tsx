@@ -26,7 +26,11 @@ export default function NIDPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   return (
-      breadcrumb={[{ label: "Home", href: "/" }, { label: "Civic" }, { label: "NID" }]}
+    <ModuleLayout
+      title="NID Verification Guide"
+      description="Step-by-step guide to verify, download, and correct your National ID (NID) in Bangladesh."
+      icon={IdCard}
+      breadcrumb={[{ label: "Home", href: "/" }, { label: "Civic", href: "/tools/civic/nid-verification" }, { label: "NID" }]}
     >
       <div className="space-y-6">
         {/* Official link */}
@@ -114,10 +118,3 @@ export default function NIDPage() {
     </ModuleLayout>
   );
 }
-
-    <ModuleLayout
-      title="NID Verification Guide"
-      description="Step-by-step guide to verify, download, and correct your National ID (NID) in Bangladesh."
-      icon={IdCard}
-      breadcrumb={[{ label: "Home", href: "/" }, { label: "Civic", href: "/tools/civic/nid-verification" }, { label: "NID" }]}
-    >

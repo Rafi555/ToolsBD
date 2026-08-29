@@ -26,6 +26,7 @@ export default function PdfToImagePage() {
     setBusy(true);
 
     try {
+      // @ts-ignore - pdfjs-dist has no types for this deep import
       const pdfjsLib = await import("pdfjs-dist/build/pdf");
       // @ts-ignore
       pdfjsLib.GlobalWorkerOptions.workerSrc = `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.js`;

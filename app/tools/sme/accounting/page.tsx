@@ -78,8 +78,6 @@ export default function AccountingPage() {
       icon={TrendingUp}
       breadcrumb={[{ label: "Home", href: "/" }, { label: "SME" }, { label: "Accounting" }]}
     >
-      breadcrumb={[{ label: "Home", href: "/" }, { label: "SME" }, { label: "Accounting" }]}
-    >
       <div className="space-y-5">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
           <div className="p-4 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-xl">
@@ -183,6 +181,3 @@ export default function AccountingPage() {
     </ModuleLayout>
   );
 }
-          </div>
-        </div>
-

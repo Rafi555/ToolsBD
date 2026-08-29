@@ -56,8 +56,6 @@ export default function DueTrackerPage() {
       icon={Wallet}
       breadcrumb={[{ label: "Home", href: "/" }, { label: "SME" }, { label: "Due Tracker" }]}
     >
-      breadcrumb={[{ label: "Home", href: "/" }, { label: "SME" }, { label: "Due Tracker" }]}
-    >
       <div className="space-y-5">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
           <div className="p-4 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-xl">
@@ -135,7 +133,4 @@ export default function DueTrackerPage() {
     </ModuleLayout>
   );
 }
-            <Button onClick={add}><Plus size={14} /> Add Due</Button>
-          </div>
-        </div>
 

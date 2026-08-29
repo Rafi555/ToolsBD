@@ -39,8 +39,6 @@ export default function InvoicePage() {
       icon={FileSpreadsheet}
       breadcrumb={[{ label: "Home", href: "/" }, { label: "SME" }, { label: "Invoice" }]}
     >
-      breadcrumb={[{ label: "Home", href: "/" }, { label: "SME" }, { label: "Invoice" }]}
-    >
       <div className="space-y-4 no-print">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 p-4 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-lg">
           <div>
@@ -89,11 +87,6 @@ export default function InvoicePage() {
 
         <div className="flex gap-2 justify-end">
           <Button variant="outline" onClick={save}><Save size={16} /> Save</Button>
-          <Button onClick={() => window.print()}><Printer size={16} /> Print / PDF</Button>
-        </div>
-      </div>
-
-
           <Button onClick={() => window.print()}><Printer size={16} /> Print / PDF</Button>
         </div>
       </div>

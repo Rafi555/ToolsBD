@@ -55,7 +55,6 @@ export default function CvBuilderPage() {
       description="Build an ATS-optimized resume with live preview. Auto-saves locally."
       icon={FileText}
       breadcrumb={[{ label: "Home", href: "/" }, { label: "Career" }, { label: "CV Builder" }]}
-      breadcrumb={[{ label: "Home", href: "/" }, { label: "Career" }, { label: "CV Builder" }]}
     >
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="space-y-4 no-print">
@@ -114,11 +113,6 @@ export default function CvBuilderPage() {
 
           <div className="flex gap-2">
             <Button onClick={save} variant="outline"><Save size={16} /> {saved ? "Saved!" : "Save Draft"}</Button>
-            <Button onClick={printCV}><Download size={16} /> Print / PDF</Button>
-          </div>
-        </div>
-    >
-
             <Button onClick={printCV}><Download size={16} /> Print / PDF</Button>
           </div>
         </div>

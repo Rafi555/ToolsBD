@@ -88,13 +88,6 @@ export default function ImageToPdfPage() {
     } finally {
       setBusy(false);
     }
-      pdf.save(`bdtools-images-${Date.now()}.pdf`);
-    } catch (e) {
-      console.error(e);
-      alert("Conversion failed. Please try again.");
-    } finally {
-      setBusy(false);
-    }
   };
 
   return (
@@ -161,5 +154,3 @@ export default function ImageToPdfPage() {
     </ModuleLayout>
   );
 }
-
-  };
